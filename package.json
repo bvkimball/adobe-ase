@@ -1,0 +1,55 @@
+{
+  "name": "adobe-ase",
+  "version": "1.0.0",
+  "description": "A TypeScript library for reading and writing Adobe Swatch Exchange (.ase) files",
+  "type": "module",
+  "main": "./dist/ase-lib.cjs",
+  "module": "./dist/ase-lib.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/ase-lib.js",
+      "require": "./dist/ase-lib.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ase",
+    "adobe",
+    "swatch",
+    "color",
+    "palette",
+    "swatches"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@vitest/coverage-v8": "^2.1.8",
+    "@vitest/ui": "^2.1.8",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vite-plugin-dts": "^4.3.0",
+    "vitest": "^2.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onbrandplm/ase-lib.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onbrandplm/ase-lib/issues"
+  },
+  "homepage": "https://github.com/onbrandplm/ase-lib#readme"
+}
