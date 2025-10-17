@@ -3,14 +3,14 @@
   "version": "1.0.0",
   "description": "A TypeScript library for reading and writing Adobe Swatch Exchange (.ase) files",
   "type": "module",
-  "main": "./dist/ase-lib.cjs",
-  "module": "./dist/ase-lib.js",
+  "main": "./dist/adobe-ase.cjs",
+  "module": "./dist/adobe-ase.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/ase-lib.js",
-      "require": "./dist/ase-lib.cjs"
+      "import": "./dist/adobe-ase.js",
+      "require": "./dist/adobe-ase.cjs"
     }
   },
   "files": [
@@ -33,7 +33,7 @@
     "palette",
     "swatches"
   ],
-  "author": "",
+  "author": "Brian Kimball",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22.10.2",
@@ -46,10 +46,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/onbrandplm/ase-lib.git"
+    "url": "git+https://github.com/bvkimball/adobe-ase.git"
   },
   "bugs": {
-    "url": "https://github.com/onbrandplm/ase-lib/issues"
+    "url": "https://github.com/bvkimball/adobe-ase/issues"
   },
-  "homepage": "https://github.com/onbrandplm/ase-lib#readme"
+  "homepage": "https://github.com/bvkimball/adobe-ase#readme"
 }

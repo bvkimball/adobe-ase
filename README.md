@@ -1,9 +1,9 @@
-# ASE-Lib
+# Adobe-ASE
 
 A TypeScript library for reading and writing Adobe Swatch Exchange (.ase) files.
 
-[![CI](https://github.com/onbrandplm/ase-lib/actions/workflows/ci.yml/badge.svg)](https://github.com/onbrandplm/ase-lib/actions/workflows/ci.yml)
-[![npm version](https://badge.fury.io/js/ase-lib.svg)](https://www.npmjs.com/package/ase-lib)
+[![CI](https://github.com/bvkimball/adobe-ase/actions/workflows/ci.yml/badge.svg)](https://github.com/bvkimball/adobe-ase/actions/workflows/ci.yml)
+[![npm version](https://badge.fury.io/js/adobe-ase.svg)](https://www.npmjs.com/package/adobe-ase)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Features
@@ -24,7 +24,7 @@ A TypeScript library for reading and writing Adobe Swatch Exchange (.ase) files.
 ## Installation
 
 ```bash
-npm install ase-lib
+npm install adobe-ase
 ```
 
 ## Usage
@@ -32,7 +32,7 @@ npm install ase-lib
 ### Reading ASE Files
 
 ```typescript
-import { readAse } from 'ase-lib';
+import { readAse } from 'adobe-ase';
 import { readFileSync } from 'fs';
 
 // Read ASE file
@@ -61,9 +61,9 @@ swatches.forEach((item) => {
 ### Writing ASE Files
 
 ```typescript
-import { writeAse } from 'ase-lib';
+import { writeAse } from 'adobe-ase';
 import { writeFileSync } from 'fs';
-import type { AseStructure } from 'ase-lib';
+import type { AseStructure } from 'adobe-ase';
 
 // Create color structure
 const swatches: AseStructure = [
@@ -218,7 +218,7 @@ Colors can be classified as:
 The library also exports utility functions for color conversion:
 
 ```typescript
-import { rgbToHex, cmykToHex } from 'ase-lib';
+import { rgbToHex, cmykToHex } from 'adobe-ase';
 
 // Convert RGB to hex
 const hex1 = rgbToHex({ r: 255, g: 0, b: 0 }); // "#ff0000"
@@ -242,7 +242,7 @@ import type {
   GrayColor,
   LABColor,
   ColorType,
-} from 'ase-lib';
+} from 'adobe-ase';
 ```
 
 ## API Reference

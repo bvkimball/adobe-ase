@@ -1,5 +1,5 @@
 /**
- * ASE-Lib: A TypeScript library for reading and writing Adobe Swatch Exchange (.ase) files
+ * Adobe-ASE: A TypeScript library for reading and writing Adobe Swatch Exchange (.ase) files
  *
  * @packageDocumentation
  */

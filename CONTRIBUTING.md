@@ -1,6 +1,6 @@
-# Contributing to ASE-Lib
+# Contributing to Adobe-ASE
 
-Thank you for your interest in contributing to ASE-Lib! This document provides guidelines and instructions for contributing.
+Thank you for your interest in contributing to Adobe-ASE! This document provides guidelines and instructions for contributing.
 
 ## Development Setup
 
@@ -13,8 +13,8 @@ Thank you for your interest in contributing to ASE-Lib! This document provides g
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/onbrandplm/ase-lib.git
-   cd ase-lib
+   git clone https://github.com/bvkimball/adobe-ase.git
+   cd adobe-ase
    ```
 
 2. Install dependencies:
@@ -32,7 +32,7 @@ Thank you for your interest in contributing to ASE-Lib! This document provides g
 ### Project Structure
 
 ```
-ase-lib/
+adobe-ase/
 ├── src/               # Source code
 │   ├── index.ts       # Main exports
 │   ├── types.ts       # TypeScript type definitions
@@ -174,7 +174,7 @@ Releases are handled through GitHub releases and automated via GitHub Actions.
    ```
 
 4. Create a GitHub release:
-   - Go to https://github.com/onbrandplm/ase-lib/releases/new
+   - Go to https://github.com/bvkimball/adobe-ase/releases/new
    - Select the tag you just pushed
    - Add release notes describing the changes
    - Click "Publish release"
@@ -196,7 +196,7 @@ The publish workflow (`.github/workflows/publish.yml`) handles:
 
 - **GitHub Packages**: Publishes to GitHub Package Registry
   - Uses automatic `GITHUB_TOKEN`
-  - Package scoped to `@onbrandplm/ase-lib`
+  - Package scoped to `@bvkimball/adobe-ase`
 
 - **Release Assets**: Uploads tarball to GitHub release
 
